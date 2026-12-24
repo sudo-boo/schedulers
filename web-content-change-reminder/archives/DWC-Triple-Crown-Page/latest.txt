@@ -256,7 +256,7 @@
 
   <link rel="preload" as="font" href="//delhiwatchcompany.com/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2" type="font/woff2" crossorigin>
   
-<link href="//delhiwatchcompany.com/cdn/shop/t/21/assets/theme.css?v=70659256187695645791798089094" rel="stylesheet" type="text/css" media="all" /><link href="//delhiwatchcompany.com/cdn/shop/t/21/assets/custom.css?v=38133505055369106741798089094" rel="stylesheet" type="text/css" media="all" /><link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/21/assets/apps.css?v=181677850728302373271798089094" media="print" fetchpriority="low" onload="this.media='all'">
+<link href="//delhiwatchcompany.com/cdn/shop/t/17/assets/theme.css?v=70659256187695645791783947029" rel="stylesheet" type="text/css" media="all" /><link href="//delhiwatchcompany.com/cdn/shop/t/17/assets/custom.css?v=38133505055369106741783947029" rel="stylesheet" type="text/css" media="all" /><link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/17/assets/apps.css?v=181677850728302373271783947029" media="print" fetchpriority="low" onload="this.media='all'">
   
 
   <script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta name="google-site-verification" content="u81F4PhJht2w0uXx_FwYaP4wqZewJ7pV9dP-vYNofkk">
@@ -269,7 +269,7 @@ Shopify.shop = "delhiwatchcompany.myshopify.com";
 Shopify.locale = "en";
 Shopify.currency = {"active":"INR","rate":"1.0"};
 Shopify.country = "IN";
-Shopify.theme = {"name":"Copy of 13 July - Quantity rule test","id":192140050581,"schema_name":"Concept","schema_version":"3.0.0","theme_store_id":2412,"role":"main"};
+Shopify.theme = {"name":"13 July - Quantity rule test","id":159284002965,"schema_name":"Concept","schema_version":"3.0.0","theme_store_id":2412,"role":"main"};
 Shopify.theme.handle = "null";
 Shopify.theme.style = {"id":null,"handle":null};
 Shopify.cdnHost = "delhiwatchcompany.com/cdn";
@@ -322,7 +322,7 @@ Shopify.SignInWithShop.User.recognized = false;
     window.addEventListener('load', asyncLoad, false);
   }
 })();</script>
-<script id="__st">var __st={"a":53224538261,"offset":19800,"reqid":"5fb342ab-aee0-4f6e-9036-90f7950ad13d-1798110776","pageurl":"delhiwatchcompany.com\/collections\/mens-watches\/products\/dwc-triple-crown","u":"a6d0aba0f0cb","p":"product","rtyp":"product","rid":8740491493525};</script>
+<script id="__st">var __st={"a":53224538261,"offset":19800,"reqid":"9cc481f3-56f6-41ba-9785-e76bb2c7a55d-1798134680","pageurl":"delhiwatchcompany.com\/collections\/mens-watches\/products\/dwc-triple-crown","u":"d908014aa46e","p":"product","rtyp":"product","rid":8740491493525};</script>
 <script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
 <script id="form-persister">!function(){'use strict';const t='contact',e='new_comment',n=[[t,t],['blogs',e],['comments',e],[t,'customer']],o='password',r='form_key',c=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',o],s=()=>{try{return window.sessionStorage}catch{return}},i='__shopify_v',u=t=>t.elements[r],a=function(){const t=[...n].map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(',');var e;return e=t,()=>e?[...document.querySelectorAll(e)].map((t=>t.form)):[]}();function m(t){const e=u(t);a().includes(t)&&(!e||!e.value)&&function(t){try{if(!s())return;!function(t){const e=s();if(!e)return;const n=u(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){u(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:r})),t.elements[r].value=e}(t,e),function(t,e){const n=s();if(!n)return;const r=[...t.querySelectorAll(`input[type='${o}']`)].map((({name:t})=>t)),u=[...c,...r],a={};for(const[o,c]of new FormData(t).entries())u.includes(o)||(a[o]=c);n.setItem(e,JSON.stringify({[i]:1,action:t.action,data:a}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(t)}const f=t=>{if('true'===t.dataset.persistBound)return;const e=function(t,e){const n=function(t){return'function'==typeof t.submit?t.submit:HTMLFormElement.prototype.submit}(t).bind(t);return function(){let t;return()=>{t||(t=!0,(()=>{try{e(),n()}catch(t){(t=>{console.error('form submit failed',t)})(t)}})(),setTimeout((()=>t=!1),250))}}()}(t,(()=>{m(t)}));!function(t,e){if('function'==typeof t.submit&&'function'==typeof e)try{t.submit=e}catch{}}(t,e),t.addEventListener('submit',(t=>{t.preventDefault(),e()})),t.dataset.persistBound='true'};!function(){function t(t){const e=(t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form})(t);e&&m(e)}document.addEventListener('submit',t),document.addEventListener('DOMContentLoaded',(()=>{const e=a();for(const t of e)f(t);var n;n=document.body,new window.MutationObserver((t=>{for(const e of t)if('childList'===e.type&&e.addedNodes.length)for(const t of e.addedNodes)1===t.nodeType&&'FORM'===t.tagName&&a().includes(t)&&f(t)})).observe(n,{childList:!0,subtree:!0,attributes:!1}),document.removeEventListener('submit',t)}))}()}();</script>
 <script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//delhiwatchcompany.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
@@ -341,8 +341,8 @@ Shopify.SignInWithShop.User.recognized = false;
 
 <script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
 
-  <script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/vendor.js?v=169599425471746764341798089094" defer="defer"></script>
-  <script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/theme.js?v=128913639451496758001798089094" defer="defer"></script><script>
+  <script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/vendor.js?v=169599425471746764341783947029" defer="defer"></script>
+  <script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/theme.js?v=128913639451496758001783947029" defer="defer"></script><script>
   document.documentElement.classList.replace('no-js', 'js');
 
   window.theme = window.theme || {};
@@ -423,7 +423,7 @@ Shopify.SignInWithShop.User.recognized = false;
     externalLinksNewTab: false,
     cartType: "drawer",
     isCartTemplate: false,
-    pswpModule: "\/\/delhiwatchcompany.com\/cdn\/shop\/t\/21\/assets\/photoswipe.min.js?v=41760041872977459911798089094",
+    pswpModule: "\/\/delhiwatchcompany.com\/cdn\/shop\/t\/17\/assets\/photoswipe.min.js?v=41760041872977459911783947029",
     themeName: 'Concept',
     themeVersion: '3.0.0',
     agencyId: ''
@@ -457,7 +457,6 @@ Shopify.SignInWithShop.User.recognized = false;
       };
     }
     window.OCC_CREATE_ORDER_RETRY = true
-    window.OCC_INVENTORY_NAVIGATE_TO_CART=true;
   };
 </script>
 
@@ -845,11 +844,11 @@ Shopify.SignInWithShop.User.recognized = false;
 <script>
   window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
 </script>
-<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 53224538261,storefrontBaseUrl: "https://delhiwatchcompany.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://delhiwatchcompany.com/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb","87d71563"],webPixelsConfigList: [{"id":"1443627157","configuration":"{\"accountID\":\"53224538261\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"888d18847e045748e645dd61f08f433c","type":"APP","apiClientId":5263155,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"626262165","configuration":"{\"config\":\"{\\\"pixel_id\\\":\\\"AW-320103641\\\",\\\"target_country\\\":\\\"IN\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":\\\"AW-320103641\\\/ttGmCO2B7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":\\\"AW-320103641\\\/ZUZHCOqB7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/AsPWCOSB7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/YDcjCOGB7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/42_sCN6B7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":\\\"AW-320103641\\\/CPjACPCB7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":\\\"AW-320103641\\\/-RwcCOeB7ecCENnJ0ZgB\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"a3321ca85cf5aaf6b57585fcd8d67b3a","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a","33896081"]},{"id":"325910677","configuration":"{\"pixel_id\":\"179500224217868\",\"pixel_type\":\"facebook_pixel\",\"metaapp_system_user_token\":\"-\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"7c462d7c43e27d81552f0952a7483978","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a","33896081"]},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0541","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0541","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Delhi Watch Company","paymentSettings":{"currencyCode":"INR"},"myshopifyDomain":"delhiwatchcompany.myshopify.com","countryCode":"IN","storefrontUrl":"https:\/\/delhiwatchcompany.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"46606910849173","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440"},"sku":null,"title":"White","untranslatedTitle":"White"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590639765","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.33PM.png?v=1762873440"},"sku":"","title":"Green","untranslatedTitle":"Green"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"46606910816405","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.57PM.png?v=1762873439"},"sku":null,"title":"Navy","untranslatedTitle":"Navy"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590574229","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.38PM.png?v=1762873439"},"sku":"","title":"Black","untranslatedTitle":"Black"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590606997","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.54PM.png?v=1762873439"},"sku":"","title":"Blue","untranslatedTitle":"Blue"}],"products":[{"id":"8740491493525","handle":"dwc-triple-crown","isCollective":null,"title":"DWC TRIPLE CROWN","type":"Men's Watch","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","vendor":"Delhi Watch Company","remoteShopId":null,"variants":[{"id":"46606910849173","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":null,"title":"White","untranslatedTitle":"White"},{"id":"45883590639765","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.33PM.png?v=1762873440"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Green","untranslatedTitle":"Green"},{"id":"46606910816405","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.57PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":null,"title":"Navy","untranslatedTitle":"Navy"},{"id":"45883590574229","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.38PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Black","untranslatedTitle":"Black"},{"id":"45883590606997","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.54PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Blue","untranslatedTitle":"Blue"}]}],"purchasingCompany":null},},"https://delhiwatchcompany.com/cdn","c50d2325wfc30a9cap0b53a4c9m90cc2209",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"192140050581","themeStoreId":"2412","themePublished":"true","eventMetadataId":"c6d9fa27-6a68-4048-9b1e-707bb5f9a2db","pageType":"product","resourceId":"8740491493525","shopId":"53224538261","storefrontBaseUrl":"https:\/\/delhiwatchcompany.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\", \"87d71563\"]","isMerchantRequest":"false","hashVersion":"c50d2325wfc30a9cap0b53a4c9m90cc2209","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":6499.0,\"currencyCode\":\"INR\"},\"product\":{\"title\":\"DWC TRIPLE CROWN\",\"vendor\":\"Delhi Watch Company\",\"id\":\"8740491493525\",\"untranslatedTitle\":\"DWC TRIPLE CROWN\",\"url\":\"\/products\/dwc-triple-crown\",\"type\":\"Men's Watch\"},\"id\":\"46606910849173\",\"image\":{\"src\":\"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440\"},\"sku\":null,\"title\":\"White\",\"untranslatedTitle\":\"White\"}}]]"});})();</script><script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 53224538261,storefrontBaseUrl: "https://delhiwatchcompany.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://delhiwatchcompany.com/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb","87d71563","70f943fa"],webPixelsConfigList: [{"id":"1443627157","configuration":"{\"accountID\":\"53224538261\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"888d18847e045748e645dd61f08f433c","type":"APP","apiClientId":5263155,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"626262165","configuration":"{\"config\":\"{\\\"pixel_id\\\":\\\"AW-320103641\\\",\\\"target_country\\\":\\\"IN\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":\\\"AW-320103641\\\/ttGmCO2B7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":\\\"AW-320103641\\\/ZUZHCOqB7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/AsPWCOSB7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/YDcjCOGB7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"AW-320103641\\\/42_sCN6B7ecCENnJ0ZgB\\\",\\\"MC-8C3GFL9P9R\\\"]},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":\\\"AW-320103641\\\/CPjACPCB7ecCENnJ0ZgB\\\"},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":\\\"AW-320103641\\\/-RwcCOeB7ecCENnJ0ZgB\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"a3321ca85cf5aaf6b57585fcd8d67b3a","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a","33896081"]},{"id":"325910677","configuration":"{\"pixel_id\":\"179500224217868\",\"pixel_type\":\"facebook_pixel\",\"metaapp_system_user_token\":\"-\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"7c462d7c43e27d81552f0952a7483978","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a","33896081"]},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0541","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0541","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Delhi Watch Company","paymentSettings":{"currencyCode":"INR"},"myshopifyDomain":"delhiwatchcompany.myshopify.com","countryCode":"IN","storefrontUrl":"https:\/\/delhiwatchcompany.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"46606910849173","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440"},"sku":null,"title":"White","untranslatedTitle":"White"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590639765","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.33PM.png?v=1762873440"},"sku":"","title":"Green","untranslatedTitle":"Green"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"46606910816405","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.57PM.png?v=1762873439"},"sku":null,"title":"Navy","untranslatedTitle":"Navy"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590574229","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.38PM.png?v=1762873439"},"sku":"","title":"Black","untranslatedTitle":"Black"},{"price":{"amount":6499.0,"currencyCode":"INR"},"product":{"title":"DWC TRIPLE CROWN","vendor":"Delhi Watch Company","id":"8740491493525","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","type":"Men's Watch"},"id":"45883590606997","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.54PM.png?v=1762873439"},"sku":"","title":"Blue","untranslatedTitle":"Blue"}],"products":[{"id":"8740491493525","handle":"dwc-triple-crown","isCollective":null,"title":"DWC TRIPLE CROWN","type":"Men's Watch","untranslatedTitle":"DWC TRIPLE CROWN","url":"\/products\/dwc-triple-crown","vendor":"Delhi Watch Company","remoteShopId":null,"variants":[{"id":"46606910849173","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":null,"title":"White","untranslatedTitle":"White"},{"id":"45883590639765","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.33PM.png?v=1762873440"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Green","untranslatedTitle":"Green"},{"id":"46606910816405","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.57PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":null,"title":"Navy","untranslatedTitle":"Navy"},{"id":"45883590574229","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.38PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Black","untranslatedTitle":"Black"},{"id":"45883590606997","image":{"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.31.54PM.png?v=1762873439"},"price":{"amount":6499.0,"currencyCode":"INR"},"sku":"","title":"Blue","untranslatedTitle":"Blue"}]}],"purchasingCompany":null},},"https://delhiwatchcompany.com/cdn","c50d2325wfc30a9cap0b53a4c9m90cc2209",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"159284002965","themeStoreId":"2412","themePublished":"true","eventMetadataId":"f1e25b34-e091-4906-b5fc-922fcc197706","pageType":"product","resourceId":"8740491493525","shopId":"53224538261","storefrontBaseUrl":"https:\/\/delhiwatchcompany.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\", \"87d71563\", \"70f943fa\"]","isMerchantRequest":"false","hashVersion":"c50d2325wfc30a9cap0b53a4c9m90cc2209","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":6499.0,\"currencyCode\":\"INR\"},\"product\":{\"title\":\"DWC TRIPLE CROWN\",\"vendor\":\"Delhi Watch Company\",\"id\":\"8740491493525\",\"untranslatedTitle\":\"DWC TRIPLE CROWN\",\"url\":\"\/products\/dwc-triple-crown\",\"type\":\"Men's Watch\"},\"id\":\"46606910849173\",\"image\":{\"src\":\"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440\"},\"sku\":null,\"title\":\"White\",\"untranslatedTitle\":\"White\"}}]]"});})();</script><script>
   window.ShopifyAnalytics = window.ShopifyAnalytics || {};
   window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
   window.ShopifyAnalytics.meta.currency = 'INR';
-  var meta = {"product":{"id":8740491493525,"gid":"gid:\/\/shopify\/Product\/8740491493525","vendor":"Delhi Watch Company","type":"Men's Watch","handle":"dwc-triple-crown","variants":[{"id":46606910849173,"price":649900,"name":"DWC TRIPLE CROWN - White","public_title":"White","sku":null},{"id":45883590639765,"price":649900,"name":"DWC TRIPLE CROWN - Green","public_title":"Green","sku":""},{"id":46606910816405,"price":649900,"name":"DWC TRIPLE CROWN - Navy","public_title":"Navy","sku":null},{"id":45883590574229,"price":649900,"name":"DWC TRIPLE CROWN - Black","public_title":"Black","sku":""},{"id":45883590606997,"price":649900,"name":"DWC TRIPLE CROWN - Blue","public_title":"Blue","sku":""}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":8740491493525,"requestId":"5fb342ab-aee0-4f6e-9036-90f7950ad13d-1798110776"}};
+  var meta = {"product":{"id":8740491493525,"gid":"gid:\/\/shopify\/Product\/8740491493525","vendor":"Delhi Watch Company","type":"Men's Watch","handle":"dwc-triple-crown","variants":[{"id":46606910849173,"price":649900,"name":"DWC TRIPLE CROWN - White","public_title":"White","sku":null},{"id":45883590639765,"price":649900,"name":"DWC TRIPLE CROWN - Green","public_title":"Green","sku":""},{"id":46606910816405,"price":649900,"name":"DWC TRIPLE CROWN - Navy","public_title":"Navy","sku":null},{"id":45883590574229,"price":649900,"name":"DWC TRIPLE CROWN - Black","public_title":"Black","sku":""},{"id":45883590606997,"price":649900,"name":"DWC TRIPLE CROWN - Blue","public_title":"Blue","sku":""}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":8740491493525,"requestId":"9cc481f3-56f6-41ba-9785-e76bb2c7a55d-1798134680"}};
   for (var attr in meta) {
     window.ShopifyAnalytics.meta[attr] = meta[attr];
   }
@@ -943,7 +942,7 @@ Shopify.SignInWithShop.User.recognized = false;
       
     };
     trekkie.load(
-      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":53224538261,"isMerchantRequest":null,"themeId":192140050581,"themeCityHash":"15799989555216739193","contentLanguage":"en","currency":"INR","eventMetadataId":"c6d9fa27-6a68-4048-9b1e-707bb5f9a2db"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":53224538261,"isMerchantRequest":null,"themeId":159284002965,"themeCityHash":"3444325503214323586","contentLanguage":"en","currency":"INR","eventMetadataId":"f1e25b34-e091-4906-b5fc-922fcc197706"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
     );
 
     var loaded = false;
@@ -966,7 +965,7 @@ Shopify.SignInWithShop.User.recognized = false;
       }
     });
 
-    window.ShopifyAnalytics.lib.page(null,{"pageType":"product","resourceType":"product","resourceId":8740491493525,"requestId":"5fb342ab-aee0-4f6e-9036-90f7950ad13d-1798110776","shopifyEmitted":true});
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"product","resourceType":"product","resourceId":8740491493525,"requestId":"9cc481f3-56f6-41ba-9785-e76bb2c7a55d-1798134680","shopifyEmitted":true});
 
     var eventsListenerScript = document.createElement('script');
     eventsListenerScript.async = true;
@@ -994,7 +993,7 @@ Shopify.SignInWithShop.User.recognized = false;
   data-shop-id="53224538261"
   data-render-region="gcp-us-east1"
   data-page-type="product"
-  data-theme-instance-id="192140050581"
+  data-theme-instance-id="159284002965"
   data-theme-name="Concept"
   data-theme-version="3.0.0"
   data-monorail-region="shop_domain"
@@ -1003,7 +1002,7 @@ Shopify.SignInWithShop.User.recognized = false;
   data-shs-export-with-fetch="true"
   data-shs-beacon-endpoint="https://delhiwatchcompany.com/api/collect"
 ></script>
-<meta name="shopify-y" content="1c1c3b0c-effb-4f2f-b382-b3f045a6bd06" data-expiration="1829668376000"><meta name="shopify-s" content="ae680c15-1458-4057-8c22-78d1df01e293" data-expiration="1798112576000"><meta name="request-id" content="5fb342ab-aee0-4f6e-9036-90f7950ad13d-1798110776"        >
+<meta name="shopify-y" content="bf2f875d-047e-42f4-9327-dce25bf76a80" data-expiration="1829692280000"><meta name="shopify-s" content="d5506961-4db0-4a84-927f-c48f1857e358" data-expiration="1798136480000"><meta name="request-id" content="9cc481f3-56f6-41ba-9785-e76bb2c7a55d-1798134680"        >
 </head>
 
 <body class="template-product" data-rounded-button="round" data-rounded-input="round-slight" data-rounded-block="round" data-rounded-card="round" data-button-hover="standard" data-lazy-image data-title-animation data-page-rendering>
@@ -1016,8 +1015,8 @@ Shopify.SignInWithShop.User.recognized = false;
   </svg>
 </mouse-cursor>
 <!-- BEGIN sections: header-group -->
-<div id="shopify-section-sections--28971970003093__header" class="shopify-section shopify-section-group-header-group header-section"><style>
-  #shopify-section-sections--28971970003093__header {
+<div id="shopify-section-sections--22020688117909__header" class="shopify-section shopify-section-group-header-group header-section"><style>
+  #shopify-section-sections--22020688117909__header {
     --section-padding-top: 32px;
     --section-padding-bottom: 32px;
     --color-background: 255 255 255;
@@ -1025,7 +1024,7 @@ Shopify.SignInWithShop.User.recognized = false;
     --color-transparent: 255 255 255;
   }
 </style><menu-drawer id="MenuDrawer" class="menu-drawer drawer drawer--start z-30 fixed bottom-0 left-0 h-full w-full pointer-events-none"
-  data-section-id="sections--28971970003093__header"
+  data-section-id="sections--22020688117909__header"
   hidden
 >
   <overlay-element class="overlay fixed-modal invisible opacity-0 fixed bottom-0 left-0 w-full h-screen pointer-events-none" aria-controls="MenuDrawer" aria-expanded="false"></overlay-element>
@@ -1046,7 +1045,7 @@ Shopify.SignInWithShop.User.recognized = false;
       <nav class="relative grow overflow-hidden" role="navigation">
         <ul class="drawer__scrollable drawer__menu relative w-full h-full" role="list" data-parent><li><a class="drawer__menu-item block heading text-2xl leading-none tracking-tight" href="/">Home</a></li><li><a class="drawer__menu-item block heading text-2xl leading-none tracking-tight" href="/collections/mens-watches">Watches</a></li><li><a class="drawer__menu-item block heading text-2xl leading-none tracking-tight" href="/collections/accessories">Accessories</a></li><li><a class="drawer__menu-item block heading text-2xl leading-none tracking-tight" href="/pages/about-us">About us</a></li></ul>
       </nav>
-      <div class="drawer__footer grid w-full"><div class="drawer__footer-top flex"><button type="button" class="flex gap-3 grow items-center justify-between" aria-controls="LocalizationCountry-sections--28971970003093__header" aria-expanded="false"> 
+      <div class="drawer__footer grid w-full"><div class="drawer__footer-top flex"><button type="button" class="flex gap-3 grow items-center justify-between" aria-controls="LocalizationCountry-sections--22020688117909__header" aria-expanded="false"> 
                 <span class="text-sm leading-none flex items-center gap-2 w-auto"><svg class="icon icon-currency icon-xs stroke-1 hidden md:block shrink-0" viewBox="0 0 16 16" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M0.666687 2.66675V5.33341C0.666687 6.43808 2.45735 7.33341 4.66669 7.33341C6.87602 7.33341 8.66669 6.43808 8.66669 5.33341V2.66675"></path>
       <path stroke-linecap="round" stroke-linejoin="round" d="M0.666687 5.3335V8.00016C0.666687 9.10483 2.45735 10.0002 4.66669 10.0002C5.69135 10.0002 6.62535 9.80683 7.33335 9.49016"></path>
@@ -1058,10 +1057,10 @@ Shopify.SignInWithShop.User.recognized = false;
     </svg>India (INR ₹)
                 </span><svg class="icon icon-chevron-down icon-xs flex-auto" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M6 9L12 15L18 9"></path>
-    </svg></button><modal-element id="LocalizationCountry-sections--28971970003093__header" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
-                <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="LocalizationCountry-sections--28971970003093__header" aria-expanded="false"></overlay-element>
+    </svg></button><modal-element id="LocalizationCountry-sections--22020688117909__header" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
+                <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="LocalizationCountry-sections--22020688117909__header" aria-expanded="false"></overlay-element>
                 <div class="modal__container flex flex-col z-3 absolute left-0 bottom-0 w-full">
-                  <button class="close items-center justify-center absolute top-0 right-0" type="button" aria-controls="LocalizationCountry-sections--28971970003093__header" aria-expanded="false" is="magnet-button" aria-label="Close">
+                  <button class="close items-center justify-center absolute top-0 right-0" type="button" aria-controls="LocalizationCountry-sections--22020688117909__header" aria-expanded="false" is="magnet-button" aria-label="Close">
                     <span class="inline-block" data-text><svg class="icon icon-close icon-md" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 15L15 5M5 5L15 15"></path>
     </svg></span>
@@ -3224,7 +3223,7 @@ Shopify.SignInWithShop.User.recognized = false;
     </div>
   </div>
 </menu-drawer>
-<header data-section-id="sections--28971970003093__header" class="header header--center-drawer mobile:header--center page-width page-width--full section section--rounded section--padding grid items-center z-20 relative w-full" is="sticky-header" data-sticky-type="on-scroll-up"><div class="header__icons header__icons--start flex justify-start z-2">
+<header data-section-id="sections--22020688117909__header" class="header header--center-drawer mobile:header--center page-width page-width--full section section--rounded section--padding grid items-center z-20 relative w-full" is="sticky-header" data-sticky-type="on-scroll-up"><div class="header__icons header__icons--start flex justify-start z-2">
   <div class="header__buttons flex items-center gap-1d5"><a href="/search" class="search-drawer-button flex items-center justify-center" is="magnet-link" aria-controls="SearchDrawer" aria-expanded="false" >
         <span class="sr-only">Search</span><svg class="icon icon-search icon-lg" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" d="m21 21-3.636-3.636m0 0A9 9 0 1 0 4.636 4.636a9 9 0 0 0 12.728 12.728Z"></path>
@@ -3283,18 +3282,18 @@ Shopify.SignInWithShop.User.recognized = false;
   </svg>
 </span><span class="header__cutout cutout opacity-0 absolute left-0 top-100 w-full pointer-events-none"></span></header><span class="overlay opacity-0 z-1 fixed left-0 w-full pointer-events-none"></span><script>
   if (Shopify.designMode) {
-    document.documentElement.style.setProperty('--header-height', Math.round(document.getElementById('shopify-section-sections--28971970003093__header').clientHeight) + 'px');
+    document.documentElement.style.setProperty('--header-height', Math.round(document.getElementById('shopify-section-sections--22020688117909__header').clientHeight) + 'px');
   }
 </script>
 
 
 </div>
 <!-- END sections: header-group --><!-- BEGIN sections: overlay-group -->
-<div id="shopify-section-sections--28971971412117__cart-drawer" class="shopify-section shopify-section-group-overlay-group"><script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/cart.js?v=17789051820560709121798089094" defer></script><cart-drawer id="CartDrawer" class="cart-drawer drawer drawer--end z-35 fixed bottom-0 left-0 h-full w-full pointer-events-none"
+<div id="shopify-section-sections--22020689526933__cart-drawer" class="shopify-section shopify-section-group-overlay-group"><script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/cart.js?v=17789051820560709121783947029" defer></script><cart-drawer id="CartDrawer" class="cart-drawer drawer drawer--end z-35 fixed bottom-0 left-0 h-full w-full pointer-events-none"
     role="dialog"
     aria-modal="true"
     aria-label="Cart"
-    data-section-id="sections--28971971412117__cart-drawer"
+    data-section-id="sections--22020689526933__cart-drawer"
     shopify-design-mode
     hidden
   >
@@ -3303,12 +3302,12 @@ Shopify.SignInWithShop.User.recognized = false;
       <gesture-element class="drawer__header flex justify-between opacity-0 invisible relative">
         <ul class="drawer__tabs flex gap-10" is="tab-list">
           <li>
-            <button class="drawer__tab relative" type="button" aria-controls="MiniCart-sections--28971971412117__cart-drawer" aria-expanded="true">
+            <button class="drawer__tab relative" type="button" aria-controls="MiniCart-sections--22020689526933__cart-drawer" aria-expanded="true">
               <span class="drawer__title heading lg:text-3xl text-2xl leading-none tracking-tight">Cart</span>
               <cart-count class="count absolute font-medium text-xs lg:text-sm leading-none" aria-label="0 items" hidden>0</cart-count>
             </button>
           </li><li>
-              <button class="drawer__tab" type="button" aria-controls="RecentlyViewed-sections--28971971412117__cart-drawer" aria-expanded="false">
+              <button class="drawer__tab" type="button" aria-controls="RecentlyViewed-sections--22020689526933__cart-drawer" aria-expanded="false">
                 <span class="drawer__title heading lg:text-3xl text-2xl leading-none tracking-tight">Recently viewed</span>
               </button>
             </li></ul>
@@ -3321,7 +3320,7 @@ Shopify.SignInWithShop.User.recognized = false;
       </gesture-element>
 
       <div class="drawer__content opacity-0 invisible flex flex-col h-full grow shrink">
-        <div id="MiniCart-sections--28971971412117__cart-drawer" class="drawer__panel opacity-0 flex flex-col overflow-hidden" open>
+        <div id="MiniCart-sections--22020689526933__cart-drawer" class="drawer__panel opacity-0 flex flex-col overflow-hidden" open>
           <span class="sr-only">Cart</span>
           <div class="flex flex-col h-full"><div class="drawer__scrollable relative flex justify-center items-start grow shrink text-center">
                 <div class="drawer__empty grid gap-5 md:gap-8">
@@ -3336,34 +3335,34 @@ Shopify.SignInWithShop.User.recognized = false;
                 </div>
               </div><div class="drawer__scrollable relative flex flex-col gap-9 grow shrink hidden"><div class="free-shipping-bar grid gap-3 w-full"><span class="text-sm leading-tight">Spend <span class="font-bold"><span class=money> Rs. 1,000.00 </span></span> more to reach free shipping!</span>
     <progress-bar class="overflow-hidden rounded-full" style="--progress: 0%;"></progress-bar></div>
-<cart-items class="block grow" data-section-id="sections--28971971412117__cart-drawer">
+<cart-items class="block grow" data-section-id="sections--22020689526933__cart-drawer">
                 <ul class="horizontal-products grid" role="list"></ul>
               </cart-items></div>
-            <div class="drawer__footer grid w-full hidden"><div class="drawer__footer-top flex"><button type="button" class="flex gap-2d5 grow items-center justify-center" aria-controls="CartNote-sections--28971971412117__cart-drawer" aria-expanded="false"><svg class="icon icon-note icon-lg icon-light flex-auto" viewBox="0 0 25 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="drawer__footer grid w-full hidden"><div class="drawer__footer-top flex"><button type="button" class="flex gap-2d5 grow items-center justify-center" aria-controls="CartNote-sections--22020689526933__cart-drawer" aria-expanded="false"><svg class="icon icon-note icon-lg icon-light flex-auto" viewBox="0 0 25 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path class="fill" d="M12.9 2H12.1C8.73969 2 7.05953 2 5.77606 2.65396C4.64708 3.2292 3.7292 4.14708 3.15396 5.27606C2.5 6.55953 2.5 8.23969 2.5 11.6V12.4C2.5 15.7603 2.5 17.4405 3.15396 18.7239C3.7292 19.8529 4.64708 20.7708 5.77606 21.346C7.05953 22 8.73969 22 12.1 22H13.5C14.4319 22 14.8978 22 15.2654 21.8478C15.7554 21.6448 16.1448 21.2554 16.3478 20.7654C16.5 20.3978 16.5 19.9319 16.5 19C16.5 18.0681 16.5 17.6021 16.6522 17.2346C16.8552 16.7445 17.2446 16.3552 17.7346 16.1522C18.1022 16 18.5681 16 19.5 16C20.4319 16 20.8978 16 21.2654 15.8477C21.7554 15.6447 22.1448 15.2554 22.3478 14.7653C22.5 14.3978 22.5 13.9319 22.5 13V11.6C22.5 8.23969 22.5 6.55953 21.846 5.27606C21.2708 4.14708 20.3529 3.2292 19.2239 2.65396C17.9405 2 16.2603 2 12.9 2Z"></path>
       <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 21.5V19.2C16.5 18.0799 16.5 17.5198 16.718 17.092C16.9097 16.7157 17.2157 16.4097 17.592 16.218C18.0198 16 18.5799 16 19.7 16H22M7.5 7H15.5M7.5 11H13.5M7.5 15H9.5M15.6716 22H12.1C8.73969 22 7.05953 22 5.77606 21.346C4.64708 20.7708 3.7292 19.8529 3.15396 18.7239C2.5 17.4405 2.5 15.7603 2.5 12.4V11.6C2.5 8.23969 2.5 6.55953 3.15396 5.27606C3.7292 4.14708 4.64708 3.2292 5.77606 2.65396C7.05953 2 8.73969 2 12.1 2H12.9C16.2603 2 17.9405 2 19.2239 2.65396C20.3529 3.2292 21.2708 4.14708 21.846 5.27606C22.5 6.55953 22.5 8.23969 22.5 11.6V15.1716C22.5 15.5088 22.5 15.6774 22.4912 15.8399C22.4171 17.2049 21.8791 18.5036 20.9663 19.5212C20.8577 19.6423 20.7385 19.7615 20.5 20V20C20.2615 20.2385 20.1423 20.3577 20.0212 20.4663C19.0036 21.3791 17.7049 21.9171 16.3399 21.9912C16.1774 22 16.0088 22 15.6716 22Z"></path>
     </svg><span class="reversed-link text-sm leading-tight">Order note</span>
-                    </button><button type="button" class="flex gap-2d5 grow items-center justify-center" aria-controls="ShippingCalculator-sections--28971971412117__cart-drawer" aria-expanded="false"><svg class="icon icon-package icon-lg icon-light flex-auto" viewBox="0 0 25 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    </button><button type="button" class="flex gap-2d5 grow items-center justify-center" aria-controls="ShippingCalculator-sections--22020689526933__cart-drawer" aria-expanded="false"><svg class="icon icon-package icon-lg icon-light flex-auto" viewBox="0 0 25 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path class="fill" d="M22.5 14.2825V7.28202C22.5 7.10718 22.4083 6.94515 22.2583 6.8552C22.0995 6.75991 21.9009 6.76067 21.7429 6.85718L15.0012 10.9731C14.0927 11.5278 13.6384 11.8052 13.1525 11.9135C12.7228 12.0092 12.2772 12.0092 11.8475 11.9135C11.3616 11.8052 10.9073 11.5278 9.99878 10.9731L3.25714 6.85718C3.09906 6.76067 2.90048 6.75991 2.74166 6.8552C2.59174 6.94515 2.5 7.10718 2.5 7.28202V14.2825C2.5 15.2735 2.5 15.769 2.64219 16.2143C2.76802 16.6083 2.97396 16.972 3.24708 17.2826C3.55572 17.6336 3.98062 17.8886 4.83042 18.3984L10.0304 21.5184C10.9283 22.0572 11.3773 22.3266 11.8565 22.4318C12.2805 22.5249 12.7195 22.5249 13.1435 22.4318C13.6227 22.3266 14.0717 22.0572 14.9696 21.5184L20.1696 18.3984C21.0194 17.8886 21.4443 17.6336 21.7529 17.2826C22.026 16.972 22.232 16.6083 22.3578 16.2143C22.5 15.769 22.5 15.2735 22.5 14.2825Z"></path>
       <path stroke-linecap="round" stroke-linejoin="round" d="M7.99988 9.5L17 4M12.5 12.5L21.5 7M12.5 12.5L3.5 7M12.5 12.5V22.5M2.5 9.71771V14.2823C2.5 15.2733 2.5 15.7688 2.64219 16.2141C2.76802 16.6081 2.97396 16.9718 3.24708 17.2824C3.55572 17.6334 3.98062 17.8884 4.83042 18.3983L10.0304 21.5183C10.9283 22.057 11.3773 22.3264 11.8565 22.4316C12.2805 22.5247 12.7195 22.5247 13.1435 22.4316C13.6227 22.3264 14.0717 22.057 14.9696 21.5183L20.1696 18.3983C21.0194 17.8884 21.4443 17.6334 21.7529 17.2824C22.026 16.9718 22.232 16.6081 22.3578 16.2141C22.5 15.7688 22.5 15.2733 22.5 14.2823V9.71771C22.5 8.72669 22.5 8.23117 22.3578 7.78593C22.232 7.39192 22.026 7.02818 21.7529 6.71757C21.4443 6.36657 21.0194 6.11163 20.1696 5.60175L14.9696 2.48175C14.0717 1.94301 13.6227 1.67364 13.1435 1.56839C12.7195 1.4753 12.2805 1.4753 11.8565 1.56839C11.3773 1.67364 10.9283 1.94301 10.0304 2.48175L4.83042 5.60175C3.98062 6.11163 3.55572 6.36657 3.24708 6.71757C2.97396 7.02818 2.76802 7.39192 2.64219 7.78593C2.5 8.23117 2.5 8.72669 2.5 9.71771Z"></path>
     </svg><span class="reversed-link text-sm leading-tight">Shipping</span>
-                    </button><modal-element id="CartNote-sections--28971971412117__cart-drawer" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
-                      <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="CartNote-sections--28971971412117__cart-drawer" aria-expanded="false"></overlay-element>
+                    </button><modal-element id="CartNote-sections--22020689526933__cart-drawer" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
+                      <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="CartNote-sections--22020689526933__cart-drawer" aria-expanded="false"></overlay-element>
                       <div class="modal__container flex flex-col z-3 absolute left-0 bottom-0 w-full">
                         <div class="modal__header flex items-center justify-between relative">
                           <span class="font-medium text-sm md:text-base">Order special instructions</span>
-                          <button class="close flex items-center justify-center absolute top-0 right-0" type="button" is="magnet-button" aria-controls="CartNote-sections--28971971412117__cart-drawer" aria-expanded="false" aria-label="Close"><svg class="icon icon-close icon-md" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <button class="close flex items-center justify-center absolute top-0 right-0" type="button" is="magnet-button" aria-controls="CartNote-sections--22020689526933__cart-drawer" aria-expanded="false" aria-label="Close"><svg class="icon icon-close icon-md" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 15L15 5M5 5L15 15"></path>
     </svg></button>
                         </div>
                         <div class="modal__content flex flex-col overflow-hidden">
                           <cart-note class="modal__scrollable grid gap-4">
                             <div class="field">
-                              <textarea name="note" class="textarea is-floating" rows="3" placeholder=" " id="CartNoteForm-sections--28971971412117__cart-drawer"></textarea>
-                              <label class="label is-floating" for="CartNoteForm-sections--28971971412117__cart-drawer">Order note</label>
+                              <textarea name="note" class="textarea is-floating" rows="3" placeholder=" " id="CartNoteForm-sections--22020689526933__cart-drawer"></textarea>
+                              <label class="label is-floating" for="CartNoteForm-sections--22020689526933__cart-drawer">Order note</label>
                             </div>
                             <div class="justify-self-start">
-                              <button class="button button--primary" type="button" is="hover-button" aria-controls="CartNote-sections--28971971412117__cart-drawer" aria-expanded="false">
+                              <button class="button button--primary" type="button" is="hover-button" aria-controls="CartNote-sections--22020689526933__cart-drawer" aria-expanded="false">
                                 <span class="btn-fill" data-fill></span>
                                 <span class="btn-text">Apply</span>
                               </button>
@@ -3371,12 +3370,12 @@ Shopify.SignInWithShop.User.recognized = false;
                           </cart-note>
                         </div>
                       </div>
-                    </modal-element><modal-element id="ShippingCalculator-sections--28971971412117__cart-drawer" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
-                      <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="ShippingCalculator-sections--28971971412117__cart-drawer" aria-expanded="false"></overlay-element>
+                    </modal-element><modal-element id="ShippingCalculator-sections--22020689526933__cart-drawer" class="modal invisible absolute bottom-0 left-0 w-full h-full" role="dialog" hidden>
+                      <overlay-element class="fixed-modal opacity-0 z-1 absolute top-0 left-0 w-full h-full" aria-controls="ShippingCalculator-sections--22020689526933__cart-drawer" aria-expanded="false"></overlay-element>
                       <div class="modal__container flex flex-col z-3 absolute left-0 bottom-0 w-full">
                         <div class="modal__header flex items-center justify-between relative">
                           <span class="font-medium text-sm md:text-base">Estimate shipping rates</span>
-                          <button class="close flex items-center justify-center absolute top-0 right-0" type="button" aria-controls="ShippingCalculator-sections--28971971412117__cart-drawer" aria-expanded="false" is="magnet-button" aria-label="Close"><svg class="icon icon-close icon-md" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <button class="close flex items-center justify-center absolute top-0 right-0" type="button" aria-controls="ShippingCalculator-sections--22020689526933__cart-drawer" aria-expanded="false" is="magnet-button" aria-label="Close"><svg class="icon icon-close icon-md" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 15L15 5M5 5L15 15"></path>
     </svg></button>
                         </div>
@@ -3389,7 +3388,7 @@ Shopify.SignInWithShop.User.recognized = false;
                                   class="select is-floating"
                                   autocomplete="country"
                                   is="custom-select"
-                                  id="ShippingCalculatorCountry-sections--28971971412117__cart-drawer"
+                                  id="ShippingCalculatorCountry-sections--22020689526933__cart-drawer"
                                 ><option value="Afghanistan" data-provinces="[]">Afghanistan</option>
 <option value="Aland Islands" data-provinces="[]">Åland Islands</option>
 <option value="Albania" data-provinces="[]">Albania</option>
@@ -3628,7 +3627,7 @@ Shopify.SignInWithShop.User.recognized = false;
 <option value="Zambia" data-provinces="[]">Zambia</option>
 <option value="Zimbabwe" data-provinces="[]">Zimbabwe</option></select><svg class="icon icon-chevron-up icon-sm absolute" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M6 15L12 9L18 15"></path>
-    </svg><label class="label is-floating" for="ShippingCalculatorCountry-sections--28971971412117__cart-drawer">Country/region</label>
+    </svg><label class="label is-floating" for="ShippingCalculatorCountry-sections--22020689526933__cart-drawer">Country/region</label>
                               </div>
                               <div class="field" hidden>
                                 <select
@@ -3636,11 +3635,11 @@ Shopify.SignInWithShop.User.recognized = false;
                                   class="select is-floating"
                                   autocomplete="address-level1"
                                   is="custom-select"
-                                  id="ShippingCalculatorProvince-sections--28971971412117__cart-drawer"
+                                  id="ShippingCalculatorProvince-sections--22020689526933__cart-drawer"
                                 >
                                 </select><svg class="icon icon-chevron-up icon-sm absolute" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M6 15L12 9L18 15"></path>
-    </svg><label class="label is-floating" for="ShippingCalculatorProvince-sections--28971971412117__cart-drawer">Province</label>
+    </svg><label class="label is-floating" for="ShippingCalculatorProvince-sections--22020689526933__cart-drawer">Province</label>
                               </div>
                             </country-province>
                             <div class="field">
@@ -3651,10 +3650,10 @@ Shopify.SignInWithShop.User.recognized = false;
                                 autocapitalize="characters"
                                 autocomplete="postal-code"
                                 placeholder=" "
-                                id="ShippingCalculatorZip-sections--28971971412117__cart-drawer"
+                                id="ShippingCalculatorZip-sections--22020689526933__cart-drawer"
                                 
                               />
-                              <label class="label is-floating" for="ShippingCalculatorZip-sections--28971971412117__cart-drawer">Postal/ZIP code</label>
+                              <label class="label is-floating" for="ShippingCalculatorZip-sections--22020689526933__cart-drawer">Postal/ZIP code</label>
                             </div>
                             <div class="justify-self-start">
                               <button class="button button--primary" type="submit" is="hover-button">
@@ -3685,13 +3684,13 @@ Shopify.SignInWithShop.User.recognized = false;
                       </a></form></div>
             </div>
           </div>
-        </div><div id="RecentlyViewed-sections--28971971412117__cart-drawer" class="drawer__panel opacity-0 flex flex-col overflow-hidden">
+        </div><div id="RecentlyViewed-sections--22020689526933__cart-drawer" class="drawer__panel opacity-0 flex flex-col overflow-hidden">
             <span class="sr-only">Recently viewed</span>
-            <recently-viewed class="cart__recent flex flex-col h-full" data-url="/search?section_id=sections--28971971412117__cart-drawer&type=product&q=" data-limit="5" data-product-id="8740491493525"></recently-viewed>
+            <recently-viewed class="cart__recent flex flex-col h-full" data-url="/search?section_id=sections--22020689526933__cart-drawer&type=product&q=" data-limit="5" data-product-id="8740491493525"></recently-viewed>
           </div></div>
     </div>
   </cart-drawer>
-</div><div id="shopify-section-sections--28971971412117__search-drawer" class="shopify-section shopify-section-group-overlay-group"><script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/search.js?v=153964456974568625491798089094" defer></script><search-drawer id="SearchDrawer" class="search-drawer drawer drawer--end z-35 fixed bottom-0 left-0 h-full w-full pointer-events-none"
+</div><div id="shopify-section-sections--22020689526933__search-drawer" class="shopify-section shopify-section-group-overlay-group"><script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/search.js?v=153964456974568625491783947029" defer></script><search-drawer id="SearchDrawer" class="search-drawer drawer drawer--end z-35 fixed bottom-0 left-0 h-full w-full pointer-events-none"
     role="dialog"
     aria-modal="true"
     aria-label="Search"
@@ -3712,16 +3711,16 @@ Shopify.SignInWithShop.User.recognized = false;
       <div class="drawer__content opacity-0 invisible flex flex-col h-full grow shrink">
         <div class="drawer__scrollable relative flex flex-col grow shrink"><form class="search__form flex flex-col gap-8 h-full relative" action="/search" method="GET" role="search"
     is="predictive-search"
-    data-section-id="sections--28971971412117__search-drawer"
+    data-section-id="sections--22020689526933__search-drawer"
     data-limit="3"
   >
   <input type="hidden" name="options[prefix]" value="last" />
-  <label class="sr-only" for="SearchFormInput-sections--28971971412117__search-drawer">Search</label>
+  <label class="sr-only" for="SearchFormInput-sections--22020689526933__search-drawer">Search</label>
   <div class="search__field field flex items-center gap-4 relative"><input
       class="input search__input"
       type="search"
       name="q"
-      id="SearchFormInput-sections--28971971412117__search-drawer"
+      id="SearchFormInput-sections--22020689526933__search-drawer"
       placeholder="Search for ..."
       autocomplete="off"
       autocorrect="off"
@@ -3731,14 +3730,14 @@ Shopify.SignInWithShop.User.recognized = false;
         <span>Clear</span><svg class="icon icon-loader icon-sm absolute opacity-0 invisible animate-spin" viewBox="0 0 18 18" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M0.7,9.9C0.5,5.2,4.1,1.2,8.5,1c4.7-0.3,8.9,3.8,8.8,8.8"></path>
     </svg></button></div>
-    <div id="PredictiveSearchResults-sections--28971971412117__search-drawer" class="search__box search__results text-left flex flex-col items-start grow gap-10" role="listbox"></div></form>
+    <div id="PredictiveSearchResults-sections--22020689526933__search-drawer" class="search__box search__results text-left flex flex-col items-start grow gap-10" role="listbox"></div></form>
 </div>
       </div>
     </div>
   </search-drawer>
-</div><div id="shopify-section-sections--28971971412117__newsletter-popup" class="shopify-section shopify-section-group-overlay-group">
-</div><div id="shopify-section-sections--28971971412117__cookie-banner" class="shopify-section shopify-section-group-overlay-group"><style>
-  #shopify-section-sections--28971971412117__cookie-banner {
+</div><div id="shopify-section-sections--22020689526933__newsletter-popup" class="shopify-section shopify-section-group-overlay-group">
+</div><div id="shopify-section-sections--22020689526933__cookie-banner" class="shopify-section shopify-section-group-overlay-group"><style>
+  #shopify-section-sections--22020689526933__cookie-banner {
     --color-drawer-text: 23 23 23;
     --color-drawer-background: 255 255 255;
     --color-drawer-button-gradient: #171717;
@@ -3752,15 +3751,15 @@ Shopify.SignInWithShop.User.recognized = false;
   }
 </style>
 
-<link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/21/assets/cookie-banner.css?v=179383910087388436671798089094" media="print" onload="this.media='all'">
-<noscript><link href="//delhiwatchcompany.com/cdn/shop/t/21/assets/cookie-banner.css?v=179383910087388436671798089094" rel="stylesheet" type="text/css" media="all" /></noscript>
-<script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/cookie-banner.js?v=98522237682082888991798089094" defer="defer"></script>
+<link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/17/assets/cookie-banner.css?v=179383910087388436671783947029" media="print" onload="this.media='all'">
+<noscript><link href="//delhiwatchcompany.com/cdn/shop/t/17/assets/cookie-banner.css?v=179383910087388436671783947029" rel="stylesheet" type="text/css" media="all" /></noscript>
+<script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/cookie-banner.js?v=98522237682082888991783947029" defer="defer"></script>
 
 <cookie-banner id="CookieBanner" class="x-modal cookie-modal drawer z-35 fixed bottom-0 left-0 h-full w-full pointer-events-none"
   data-delay="5"
   data-test-mode="false"
   role="dialog"
-  aria-labelledby="Dialog-sections--28971971412117__cookie-banner-Heading1"
+  aria-labelledby="Dialog-sections--22020689526933__cookie-banner-Heading1"
   aria-modal="false"
   shopify-design-mode
   hidden
@@ -3777,7 +3776,7 @@ Shopify.SignInWithShop.User.recognized = false;
     </gesture-element>
     <div class="drawer__content opacity-0 invisible">
       <div class="drawer__scrollable relative w-full">
-        <div class="cookie-banner text-center"><h2 id="Dialog-sections--28971971412117__cookie-banner-Heading1" class="heading leading-none tracking-none text-lg-2xl" ><split-words class="split-words block" data-animate="fade-up-large" data-animate-delay="250">We use cookies</split-words></h2>
+        <div class="cookie-banner text-center"><h2 id="Dialog-sections--22020689526933__cookie-banner-Heading1" class="heading leading-none tracking-none text-lg-2xl" ><split-words class="split-words block" data-animate="fade-up-large" data-animate-delay="250">We use cookies</split-words></h2>
 <div class="rte leading-normal body text-base" ><p>This site uses cookies for better user experience and analytics.</p></div>
 <empty-element class="block spacing-section" style="--spacing-height-desktop: 16px; --spacing-height-mobile: 12px;" ></empty-element>
 <div class="cookie__buttons" >
@@ -3801,8 +3800,8 @@ Shopify.SignInWithShop.User.recognized = false;
 </cookie-banner>
 
 
-</div><div id="shopify-section-sections--28971971412117__mobile-dock" class="shopify-section shopify-section-group-overlay-group mobile-dock-section"><style>
-    #shopify-section-sections--28971971412117__mobile-dock {
+</div><div id="shopify-section-sections--22020689526933__mobile-dock" class="shopify-section shopify-section-group-overlay-group mobile-dock-section"><style>
+    #shopify-section-sections--22020689526933__mobile-dock {
       --section-padding-top: 8px;
       --section-padding-bottom: 8px;--color-background: 255 255 255;--color-foreground: 0 0 0;
   --color-border: var(--color-foreground)/ 0.1;
@@ -3810,9 +3809,9 @@ Shopify.SignInWithShop.User.recognized = false;
   --color-border-light: var(--color-foreground)/ 0.06;}
   </style>
 
-  <link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/21/assets/mobile-dock.css?v=23037161272498836261798089094" media="print" onload="this.media='all'">
-  <noscript><link href="//delhiwatchcompany.com/cdn/shop/t/21/assets/mobile-dock.css?v=23037161272498836261798089094" rel="stylesheet" type="text/css" media="all" /></noscript>
-  <script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/mobile-dock.js?v=86956832444456538811798089094" defer="defer"></script>
+  <link rel="stylesheet" href="//delhiwatchcompany.com/cdn/shop/t/17/assets/mobile-dock.css?v=23037161272498836261783947029" media="print" onload="this.media='all'">
+  <noscript><link href="//delhiwatchcompany.com/cdn/shop/t/17/assets/mobile-dock.css?v=23037161272498836261783947029" rel="stylesheet" type="text/css" media="all" /></noscript>
+  <script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/mobile-dock.js?v=86956832444456538811783947029" defer="defer"></script>
 
   <mobile-dock class="mobile-dock mobile-dock--6-col fixed z-25 left-0 bottom-0 w-full flex invisible section--divider section--rounded"><a class="dock__item flex flex-col items-center justify-center gap-1d5 grow shrink-0 cursor-pointer" href="/" ><svg class="icon icon-home icon-sm" viewBox="0 0 20 20" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M18.3337 14.1667V10.4538C18.3337 9.09868 18.3337 8.42113 18.1681 7.79394C18.006 7.17971 17.7284 6.602 17.35 6.09172C16.9637 5.57066 16.4346 5.1474 15.3764 4.30088L14.9979 3.99805L14.9979 3.99804C13.2143 2.57117 12.3225 1.85774 11.3335 1.58413C10.4611 1.34279 9.53956 1.34279 8.66717 1.58413C7.67815 1.85774 6.78636 2.57118 5.00277 3.99805L5.00276 3.99805L4.62423 4.30088C3.56607 5.1474 3.037 5.57066 2.65064 6.09172C2.27227 6.602 1.99461 7.17971 1.83251 7.79394C1.66699 8.42113 1.66699 9.09868 1.66699 10.4538V14.1667C1.66699 16.4679 3.53247 18.3333 5.83366 18.3333C6.75413 18.3333 7.50033 17.5871 7.50033 16.6667V13.3333C7.50033 11.9526 8.61961 10.8333 10.0003 10.8333C11.381 10.8333 12.5003 11.9526 12.5003 13.3333V16.6667C12.5003 17.5871 13.2465 18.3333 14.167 18.3333C16.4682 18.3333 18.3337 16.4679 18.3337 14.1667Z"/>
@@ -3851,23 +3850,23 @@ Shopify.SignInWithShop.User.recognized = false;
 </div>
 <!-- END sections: overlay-group --><div class="page-container" id="PageContainer">
     <main class="main-content relative" id="MainContent" role="main">
-      <div id="shopify-section-template--28971975934101__main-product" class="shopify-section"><style>
-  #shopify-section-template--28971975934101__main-product {
+      <div id="shopify-section-template--22020694048917__main-product" class="shopify-section"><style>
+  #shopify-section-template--22020694048917__main-product {
     --section-padding-top: 0px;
     --section-padding-bottom: 84px;
   }
 
   @media screen and (min-width: 1024px) {
-    #shopify-section-template--28971975934101__main-product {--product-grid: auto / minmax(0, 1.32fr) minmax(0, 0.68fr);
+    #shopify-section-template--22020694048917__main-product {--product-grid: auto / minmax(0, 1.32fr) minmax(0, 0.68fr);
     }
   }@media screen and (max-width: 767px) {
-    #shopify-section-template--28971975934101__main-product {
+    #shopify-section-template--22020694048917__main-product {
       --aspect-ratio: 0.896700143472023;
     }
   }
 
   @media screen and (min-width: 768px) {
-    #shopify-section-template--28971975934101__main-product {
+    #shopify-section-template--22020694048917__main-product {
       --aspect-ratio: 0.896700143472023;
     }
   }
@@ -3876,14 +3875,14 @@ Shopify.SignInWithShop.User.recognized = false;
     <div class="featured-product product product--thumbnail flex flex-col items-start lg:grid gap-5 w-full relative"><media-gallery
   class="product__gallery product__gallery--full_width block w-full relative
 "
-  form="ProductForm-template--28971975934101__main-product-8740491493525"
+  form="ProductForm-template--22020694048917__main-product-8740491493525"
   aria-label="Gallery Viewer"
   data-animate="fade-up"
   data-immediate
 ><div class="product__media-container flex flex-col gap-4 items-start"
   >
     <div class="relative w-full h-full">
-      <slider-element id="SliderGallery-template--28971975934101__main-product-8740491493525" class="slider slider--desktop slider--tablet block w-full h-full" selector=".product__media">
+      <slider-element id="SliderGallery-template--22020694048917__main-product-8740491493525" class="slider slider--desktop slider--tablet block w-full h-full" selector=".product__media">
         <div
           class="product__media-list flex gap-1"
         ><div class="product__media card media media--square mobile:media--adapt_first media--contain flex w-full flex-auto relative overflow-hidden"
@@ -3920,20 +3919,20 @@ Shopify.SignInWithShop.User.recognized = false;
       </slider-element>
 
       <div class="indicators hidden items-center justify-between opacity-0 z-1 absolute top-0 left-0 w-full h-full pointer-events-none">
-        <button class="button button--secondary pointer-events-auto" type="button" is="previous-button" aria-controls="SliderGallery-template--28971975934101__main-product-8740491493525" aria-label="Previous" disabled>
+        <button class="button button--secondary pointer-events-auto" type="button" is="previous-button" aria-controls="SliderGallery-template--22020694048917__main-product-8740491493525" aria-label="Previous" disabled>
           <span class="btn-fill" data-fill></span>
           <span class="btn-text"><svg class="icon icon-chevron-left icon-md transform" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M14 6L8 12L14 18"></path>
     </svg></span>
         </button>
-        <button class="button button--secondary pointer-events-auto" type="button" is="next-button" aria-controls="SliderGallery-template--28971975934101__main-product-8740491493525" aria-label="Next">
+        <button class="button button--secondary pointer-events-auto" type="button" is="next-button" aria-controls="SliderGallery-template--22020694048917__main-product-8740491493525" aria-label="Next">
           <span class="btn-fill" data-fill></span>
           <span class="btn-text"><svg class="icon icon-chevron-right icon-md transform" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M10 6L16 12L10 18"></path>
     </svg></span>
         </button>
       </div>
-    </div><scroll-shadow id="SliderThumbnails-template--28971975934101__main-product-8740491493525" class="product__thumbnails with-dots product__thumbnails--below grid items-center relative w-full"><media-dots class="product__thumbnails-list scroll-area grid items-end justify-start gap-4 w-full" aria-controls="SliderGallery-template--28971975934101__main-product-8740491493525"><button type="button"
+    </div><scroll-shadow id="SliderThumbnails-template--22020694048917__main-product-8740491493525" class="product__thumbnails with-dots product__thumbnails--below grid items-center relative w-full"><media-dots class="product__thumbnails-list scroll-area grid items-end justify-start gap-4 w-full" aria-controls="SliderGallery-template--22020694048917__main-product-8740491493525"><button type="button"
   class="product__thumbnail media media--square mobile:media--adapt_first media--contain relative overflow-hidden"
   data-media-id="36247320559765"
   aria-label="Go to item "
@@ -4002,34 +4001,34 @@ Shopify.SignInWithShop.User.recognized = false;
           </template>
         </scroll-shadow></div></media-gallery>
 <product-info
-        id="ProductInfo-template--28971975934101__main-product-8740491493525"
+        id="ProductInfo-template--22020694048917__main-product-8740491493525"
         class="product__info block sticky w-full"
         data-animate="fade-up"
         data-immediate
-        data-section-id="template--28971975934101__main-product"
+        data-section-id="template--22020694048917__main-product"
         data-product-id="8740491493525"
         data-product-url="/products/dwc-triple-crown"
         data-update-url="true"
       ><div class="product__title with-price" >
                 <h1 class="heading leading-none product-title-md mobile:product-title-md col-span-full">
                   <split-words class="split-words block" data-animate="fade-up">DWC TRIPLE CROWN</split-words>
-                </h1><div id="Price-template--28971975934101__main-product-8740491493525" class="product__price"><div class="price flex flex-wrap items-baseline gap-2 lg:flex-col xl:items-end lg:gap-1d5"
+                </h1><div id="Price-template--22020694048917__main-product-8740491493525" class="product__price"><div class="price flex flex-wrap items-baseline gap-2 lg:flex-col xl:items-end lg:gap-1d5"
 ><span class="price__regular whitespace-nowrap"><span class=money> Rs. 6,499.00 </span></span></div>
-</div></div><form method="post" action="/cart/add" id="ProductFormInstallment-template--28971975934101__main-product-8740491493525" accept-charset="UTF-8" class="installment text-sm leading-tight" enctype="multipart/form-data"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="46606910849173" />
+</div></div><form method="post" action="/cart/add" id="ProductFormInstallment-template--22020694048917__main-product-8740491493525" accept-charset="UTF-8" class="installment text-sm leading-tight" enctype="multipart/form-data"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="46606910849173" />
                   
-<input type="hidden" name="product-id" value="8740491493525" /><input type="hidden" name="section-id" value="template--28971975934101__main-product" /></form><div class="product__text rte text-sm" ><p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal;" class="MsoNormal"><b><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">Sign up for the 'Notify Me' section, and get an update on when it's back!</span></b><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;"></span></p>
+<input type="hidden" name="product-id" value="8740491493525" /><input type="hidden" name="section-id" value="template--22020694048917__main-product" /></form><div class="product__text rte text-sm" ><p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal;" class="MsoNormal"><b><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">Sign up for the 'Notify Me' section, and get an update on when it's back!</span></b><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;"></span></p>
 <p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal;" class="MsoNormal"><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">The name Triple Crown of motorsport is an unofficial title for winners of the F1 World Drivers Championship (now Monaco GP), the Indianapolis 500 and the 24 hours of Le Mans.</span></p>
 <p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal;" class="MsoNormal"><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">The watches colour schemes are inspired by some of the most famous cars and teams liveries to have participated in the races. </span></p>
-<p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-outline-level: 1;" class="MsoNormal"><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 18.0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">The colours represent the following liveries:<br>1. The GT40 Classic blue and orange gulf oil livery<br>2. The Lotus 38 which raced in the Indy 500 with the green and yellow livery<br>3. The Ferrari 312T that dominated Monaco with the white with stripes air intake<br>4. The black and papaya orange represent the only racing team to have won all 3 races - McLaren<br>5. The final dial is inspired by the helmet of the only man to have won all 3 races - the legendary Graham Hill</span><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;"></span></p></div><variant-selects id="VariantPicker-template--28971975934101__main-product-8740491493525" class="variant-picker grid gap-5 no-js-hidden" ><div class="product-form__input product-form__input--dropdown variant-input-wrapper"
+<p style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-outline-level: 1;" class="MsoNormal"><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 18.0pt; mso-ligatures: none; mso-fareast-language: EN-GB;">The colours represent the following liveries:<br>1. The GT40 Classic blue and orange gulf oil livery<br>2. The Lotus 38 which raced in the Indy 500 with the green and yellow livery<br>3. The Ferrari 312T that dominated Monaco with the white with stripes air intake<br>4. The black and papaya orange represent the only racing team to have won all 3 races - McLaren<br>5. The final dial is inspired by the helmet of the only man to have won all 3 races - the legendary Graham Hill</span><span style="font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-font-kerning: 0pt; mso-ligatures: none; mso-fareast-language: EN-GB;"></span></p></div><variant-selects id="VariantPicker-template--22020694048917__main-product-8740491493525" class="variant-picker grid gap-5 no-js-hidden" ><div class="product-form__input product-form__input--dropdown variant-input-wrapper"
           data-option-index="option1"
           data-option-slug="dial-color"
         >
-          <div class="form__label flex items-center justify-between gap-2 w-full"><label class="flex gap-2" for="Option-template--28971975934101__main-product-8740491493525-0">Dial color</label></div>
+          <div class="form__label flex items-center justify-between gap-2 w-full"><label class="flex gap-2" for="Option-template--22020694048917__main-product-8740491493525-0">Dial color</label></div>
           <div class="field">
-            <select id="Option-template--28971975934101__main-product-8740491493525-0"
+            <select id="Option-template--22020694048917__main-product-8740491493525-0"
               class="select"
               name="options[Dial color]"
-              form="ProductForm-template--28971975934101__main-product-8740491493525"
+              form="ProductForm-template--22020694048917__main-product-8740491493525"
               is="custom-select"
             ><option
                   value="White"
@@ -4062,9 +4061,9 @@ Shopify.SignInWithShop.User.recognized = false;
         </div><script type="application/json" data-selected-variant>{"id":46606910849173,"title":"White","option1":"White","option2":null,"option3":null,"sku":null,"requires_shipping":true,"taxable":true,"featured_image":{"id":44878079295637,"product_id":8740491493525,"position":4,"created_at":"2025-11-11T20:33:57+05:30","updated_at":"2025-11-11T20:34:00+05:30","alt":null,"width":1250,"height":1394,"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440","variant_ids":[46606910849173]},"available":false,"name":"DWC TRIPLE CROWN - White","public_title":"White","options":["White"],"price":649900,"weight":0,"compare_at_price":null,"inventory_management":"shopify","barcode":"","featured_media":{"alt":null,"id":36247320559765,"position":4,"preview_image":{"aspect_ratio":0.897,"height":1394,"width":1250,"src":"\/\/delhiwatchcompany.com\/cdn\/shop\/files\/Screenshot2025-11-11at8.32.14PM.png?v=1762873440"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}</script>
   </variant-selects><noscript>
   <div class="product-form__input">
-    <label class="form__label flex gap-2" for="Variants-template--28971975934101__main-product-8740491493525">Product variants</label>
+    <label class="form__label flex gap-2" for="Variants-template--22020694048917__main-product-8740491493525">Product variants</label>
     <div class="field">
-      <select name="id" id="Variants-template--28971975934101__main-product-8740491493525" class="select" form="ProductForm-template--28971975934101__main-product-8740491493525"><option
+      <select name="id" id="Variants-template--22020694048917__main-product-8740491493525" class="select" form="ProductForm-template--22020694048917__main-product-8740491493525"><option
             selected
             disabled
             value="46606910849173"
@@ -4109,14 +4108,14 @@ Shopify.SignInWithShop.User.recognized = false;
     </svg></div>
   </div>
 </noscript>
-<div class="product-form-wrapper" ><form method="post" action="/cart/add" id="ProductForm-template--28971975934101__main-product-8740491493525" accept-charset="UTF-8" class="product-form grid gap-8" enctype="multipart/form-data" data-type="add-to-cart-form" data-hide-errors="false" is="product-form"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="46606910849173" disabled /><div class="product-form__buttons grid gap-4" id="QuantityForm-template--28971975934101__main-product-8740491493525">
-      <div class="product-form__error-message alert alert--error text-sm font-medium leading-tight" role="alert" hidden></div><div class="buy-buttons flex gap-4"><label for="Quantity-template--28971975934101__main-product-8740491493525" class="label sr-only">Quantity</label>
-          <quantity-input class="quantity inline-flex flex-auto relative" data-section-id="template--28971975934101__main-product" data-product-id="8740491493525">
+<div class="product-form-wrapper" ><form method="post" action="/cart/add" id="ProductForm-template--22020694048917__main-product-8740491493525" accept-charset="UTF-8" class="product-form grid gap-8" enctype="multipart/form-data" data-type="add-to-cart-form" data-hide-errors="false" is="product-form"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="46606910849173" disabled /><div class="product-form__buttons grid gap-4" id="QuantityForm-template--22020694048917__main-product-8740491493525">
+      <div class="product-form__error-message alert alert--error text-sm font-medium leading-tight" role="alert" hidden></div><div class="buy-buttons flex gap-4"><label for="Quantity-template--22020694048917__main-product-8740491493525" class="label sr-only">Quantity</label>
+          <quantity-input class="quantity inline-flex flex-auto relative" data-section-id="template--22020694048917__main-product" data-product-id="8740491493525">
             <button type="button" name="minus" class="quantity__button" aria-label="Decrease quantity for DWC TRIPLE CROWN"><svg class="icon icon-chevron-left icon-sm stroke-2 transform" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M14 6L8 12L14 18"></path>
     </svg></button>
             <input
-              id="Quantity-template--28971975934101__main-product-8740491493525"
+              id="Quantity-template--22020694048917__main-product-8740491493525"
               class="quantity__input text-sm sm:text-base font-medium text-center"
               type="number"
               name="quantity"
@@ -4129,7 +4128,7 @@ Shopify.SignInWithShop.User.recognized = false;
               
               step="1"
               value="1"
-              form="ProductForm-template--28971975934101__main-product-8740491493525"
+              form="ProductForm-template--22020694048917__main-product-8740491493525"
             />
             <button type="button" name="plus" class="quantity__button" aria-label="Increase quantity for DWC TRIPLE CROWN"><svg class="icon icon-chevron-right icon-sm stroke-2 transform" viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path stroke-linecap="round" stroke-linejoin="round" d="M10 6L16 12L10 18"></path>
@@ -4137,7 +4136,7 @@ Shopify.SignInWithShop.User.recognized = false;
           </quantity-input><button
           type="submit"
           name="add"
-          form="ProductForm-template--28971975934101__main-product-8740491493525"
+          form="ProductForm-template--22020694048917__main-product-8740491493525"
           class="product-form__submit button button--primary button--fixed w-full"
           is="hover-button" disabled>
           <span class="btn-fill" data-fill></span>
@@ -4146,7 +4145,7 @@ Shopify.SignInWithShop.User.recognized = false;
 </div>
     
 
-    </div><input type="hidden" name="product-id" value="8740491493525" /><input type="hidden" name="section-id" value="template--28971975934101__main-product" /></form></div>
+    </div><input type="hidden" name="product-id" value="8740491493525" /><input type="hidden" name="section-id" value="template--22020694048917__main-product" /></form></div>
 <details class="product__accordion details" is="accordion-details" >
                 <summary class="details__summary flex items-center justify-between gap-2 cursor-pointer">
                   <div class="flex items-center gap-2d5"><span class="text-sm-base font-medium leading-none">Specifications</span>
@@ -4174,7 +4173,7 @@ Shopify.SignInWithShop.User.recognized = false;
 </div>
 
 
-</div><div id="shopify-section-template--28971975934101__help-drawer" class="shopify-section"><style>#shopify-block-content-1 {--color-background: 255 251 235;--color-foreground: 180 83 9;
+</div><div id="shopify-section-template--22020694048917__help-drawer" class="shopify-section"><style>#shopify-block-content-1 {--color-background: 255 251 235;--color-foreground: 180 83 9;
   --color-border: var(--color-foreground)/ 0.1;
   --color-border-dark: var(--color-foreground)/ 0.4;
   --color-border-light: var(--color-foreground)/ 0.06;--color-highlight: 255 221 191;}#shopify-block-content-2 {--color-background: 240 249 255;--color-foreground: 3 105 161;
@@ -4192,7 +4191,7 @@ Shopify.SignInWithShop.User.recognized = false;
   role="dialog"
   aria-modal="true"
   aria-label="Need help?"
-  data-section-id="template--28971975934101__help-drawer"
+  data-section-id="template--22020694048917__help-drawer"
   shopify-design-mode
   hidden
 >
@@ -4246,8 +4245,8 @@ Shopify.SignInWithShop.User.recognized = false;
 </drawer-element>
 
 
-</div><div id="shopify-section-template--28971975934101__custom_image_with_text_LkdEnp" class="shopify-section"><style>
-  #shopify-section-template--28971975934101__custom_image_with_text_LkdEnp {
+</div><div id="shopify-section-template--22020694048917__custom_image_with_text_LkdEnp" class="shopify-section"><style>
+  #shopify-section-template--22020694048917__custom_image_with_text_LkdEnp {
     --section-padding-top: 40px;
     --section-padding-bottom: 40px;
       --ratio-percent: 100.0%;
@@ -4277,31 +4276,31 @@ Shopify.SignInWithShop.User.recognized = false;
 </div>
 
 
-</div><div id="shopify-section-template--28971975934101__custom_image_with_text_BqWMjP" class="shopify-section"><style>
-  #shopify-section-template--28971975934101__custom_image_with_text_BqWMjP {
+</div><div id="shopify-section-template--22020694048917__custom_image_with_text_BqWMjP" class="shopify-section"><style>
+  #shopify-section-template--22020694048917__custom_image_with_text_BqWMjP {
     --section-padding-top: 40px;
     --section-padding-bottom: 40px;}</style>
 
 
-</div><div id="shopify-section-template--28971975934101__custom_image_with_text_aHW6qh" class="shopify-section"><style>
-  #shopify-section-template--28971975934101__custom_image_with_text_aHW6qh {
+</div><div id="shopify-section-template--22020694048917__custom_image_with_text_aHW6qh" class="shopify-section"><style>
+  #shopify-section-template--22020694048917__custom_image_with_text_aHW6qh {
     --section-padding-top: 40px;
     --section-padding-bottom: 40px;}</style>
 
 
-</div><div id="shopify-section-template--28971975934101__image_comparison_EHTfTn" class="shopify-section">
+</div><div id="shopify-section-template--22020694048917__image_comparison_EHTfTn" class="shopify-section">
 
-</div><div id="shopify-section-template--28971975934101__recently-viewed" class="shopify-section recently-section"><style>
-  #shopify-section-template--28971975934101__recently-viewed {
+</div><div id="shopify-section-template--22020694048917__recently-viewed" class="shopify-section recently-section"><style>
+  #shopify-section-template--22020694048917__recently-viewed {
     --section-padding-top: 72px;
     --section-padding-bottom: 72px;}
 </style>
 
-<recently-viewed class="recently-viewed block" data-url="/search?section_id=template--28971975934101__recently-viewed&type=product&q=" data-limit="6" data-product-id="8740491493525"></recently-viewed>
+<recently-viewed class="recently-viewed block" data-url="/search?section_id=template--22020694048917__recently-viewed&type=product&q=" data-limit="6" data-product-id="8740491493525"></recently-viewed>
 
 
-</div><div id="shopify-section-template--28971975934101__faq" class="shopify-section"><style>
-  #shopify-section-template--28971975934101__faq {
+</div><div id="shopify-section-template--22020694048917__faq" class="shopify-section"><style>
+  #shopify-section-template--22020694048917__faq {
     --section-padding-top: 84px;
     --section-padding-bottom: 84px;--color-background: 23 23 23;--color-foreground: 255 255 255;
   --color-border: var(--color-foreground)/ 0.1;
@@ -4337,7 +4336,7 @@ Shopify.SignInWithShop.User.recognized = false;
                       <div class="details__content text-base rte"><p>All orders are dispatched within 3 working days. Unless they are pre-orders or specified otherwise in your confirmation email. Once dispatched you will be notified by Email or WhatsApp! Be sure to check for any mails from our side for any shipping updates</p></div>
                     </details>
                   </div></div>
-        </div><form method="post" action="/contact#ContactForm-template--28971975934101__faq" id="ContactForm-template--28971975934101__faq" accept-charset="UTF-8" class="grow-0"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" /><sticky-element class="contact__sidebar grid gap-7d5 md:gap-10 sticky top-0">
+        </div><form method="post" action="/contact#ContactForm-template--22020694048917__faq" id="ContactForm-template--22020694048917__faq" accept-charset="UTF-8" class="grow-0"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" /><sticky-element class="contact__sidebar grid gap-7d5 md:gap-10 sticky top-0">
               <div class="flex justify-between gap-6">
                 <div class="grid gap-2d5">
                   <p class="heading lg:text-3xl text-2xl leading-none tracking-tight">Didn’t find your answer?</p>
@@ -4348,19 +4347,19 @@ Shopify.SignInWithShop.User.recognized = false;
                     class="input is-floating"
                     autocomplete="name"
                     type="text"
-                    id="ContactFormName-template--28971975934101__faq"
+                    id="ContactFormName-template--22020694048917__faq"
                     name="contact[Name]"
                     value=""
                     placeholder="Name"
                   />
-                  <label class="label is-floating" for="ContactFormName-template--28971975934101__faq">Name</label>
+                  <label class="label is-floating" for="ContactFormName-template--22020694048917__faq">Name</label>
                 </div>
                 <div class="field">
                   <input
                     class="input is-floating"
                     autocomplete="email"
                     type="email"
-                    id="ContactFormEmail-template--28971975934101__faq"
+                    id="ContactFormEmail-template--22020694048917__faq"
                     name="contact[email]"
                     spellcheck="false"
                     autocapitalize="off"
@@ -4368,20 +4367,20 @@ Shopify.SignInWithShop.User.recognized = false;
                     placeholder="Email"
                     required
                   >
-                  <label class="label is-floating" for="ContactFormEmail-template--28971975934101__faq">Email</label>
+                  <label class="label is-floating" for="ContactFormEmail-template--22020694048917__faq">Email</label>
                 </div><div class="field">
                   <textarea
                     class="textarea is-floating"
                     rows="4"
-                    id="ContactFormMessage-template--28971975934101__faq"
+                    id="ContactFormMessage-template--22020694048917__faq"
                     name="contact[Message]"
                     placeholder=" "
                   ></textarea>
-                  <label class="label is-floating" for="ContactFormMessage-template--28971975934101__faq">Message</label>
+                  <label class="label is-floating" for="ContactFormMessage-template--22020694048917__faq">Message</label>
                 </div>
                 <div class="field">
-                  <label for="ContactSubmit-template--28971975934101__faq" class="sr-only">Send message</label>
-                  <button type="submit" id="ContactSubmit-template--28971975934101__faq" class="button button--primary button--fixed" is="hover-button">
+                  <label for="ContactSubmit-template--22020694048917__faq" class="sr-only">Send message</label>
+                  <button type="submit" id="ContactSubmit-template--22020694048917__faq" class="button button--primary button--fixed" is="hover-button">
                     <span class="btn-fill" data-fill></span>
                     <span class="btn-text">Send message</span>
                   </button>
@@ -4423,8 +4422,8 @@ Shopify.SignInWithShop.User.recognized = false;
     </main>
 
     <footer-group class="footer-group block w-full"><!-- BEGIN sections: footer-group -->
-<div id="shopify-section-sections--28971969937557__footer" class="shopify-section shopify-section-group-footer-group"><style>
-  #shopify-section-sections--28971969937557__footer {
+<div id="shopify-section-sections--22020688052373__footer" class="shopify-section shopify-section-group-footer-group"><style>
+  #shopify-section-sections--22020688052373__footer {
     --section-padding-top: 72px;
     --section-padding-bottom: 72px;--color-background: 31 31 31;--color-foreground: 255 255 255;
   --color-border: var(--color-foreground)/ 0.1;
@@ -4480,11 +4479,11 @@ Shopify.SignInWithShop.User.recognized = false;
         .footer__item--link_list_e9h6JR { width: calc(50% - var(--sp-12)); }
       }
     </style></details></div>
-      </div><div class="footer__right grid gap-10"><div class="footer__newsletter grid gap-6"><p class="h3 text-xl md:title-lg leading-none tracking-none font-medium lg:font-heading">Stay updated about sales and launches with our newsletter</p><form method="post" action="/contact#newsletter-sections--28971969937557__footer" id="newsletter-sections--28971969937557__footer" accept-charset="UTF-8" class="newsletter-form grid gap-5"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="contact[tags]" value="newsletter" />
+      </div><div class="footer__right grid gap-10"><div class="footer__newsletter grid gap-6"><p class="h3 text-xl md:title-lg leading-none tracking-none font-medium lg:font-heading">Stay updated about sales and launches with our newsletter</p><form method="post" action="/contact#newsletter-sections--22020688052373__footer" id="newsletter-sections--22020688052373__footer" accept-charset="UTF-8" class="newsletter-form grid gap-5"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="contact[tags]" value="newsletter" />
   <input type="hidden" name="contact[context]" value="footer" />
   <div class="field relative">
     <input
-      id="NewsletterForm--sections--28971969937557__footer"
+      id="NewsletterForm--sections--22020688052373__footer"
       class="input is-floating input--fill"
       type="email"
       name="contact[email]"
@@ -4494,7 +4493,7 @@ Shopify.SignInWithShop.User.recognized = false;
       autocomplete="email"
       placeholder="Enter your email"
       required/>
-    <label class="label is-floating" for="NewsletterForm--sections--28971969937557__footer">Enter your email</label>
+    <label class="label is-floating" for="NewsletterForm--sections--22020688052373__footer">Enter your email</label>
     <div class="self-submit-button absolute">
       <button type="submit" class="button button--primary self-button flex justify-center items-center" is="magnet-button" data-magnet="20" aria-label="Subscribe">
         <span class="btn-text">
@@ -4507,8 +4506,8 @@ Shopify.SignInWithShop.User.recognized = false;
   </div></form></div><div class="footer__socials flex justify-start md:justify-end xl:justify-start"></div></div></footer><parallax-overlay class="footer-overlay hidden md:block z-20 absolute left-0 top-0 w-full pointer-events-none" data-target="height" data-start="100%" data-stop="0%"></parallax-overlay></div>
 
 
-</div><div id="shopify-section-sections--28971969937557__footer-copyright" class="shopify-section shopify-section-group-footer-group"><style>
-  #shopify-section-sections--28971969937557__footer-copyright {
+</div><div id="shopify-section-sections--22020688052373__footer-copyright" class="shopify-section shopify-section-group-footer-group"><style>
+  #shopify-section-sections--22020688052373__footer-copyright {
     --gradient-background: #171717;
     --color-background: 23 23 23;
     --color-foreground: 255 255 255;
@@ -4790,249 +4789,7 @@ Shopify.SignInWithShop.User.recognized = false;
   <ul hidden>
     <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
     <li id="a11y-new-window-message">Opens in a new window.</li>
-  </ul><script src="//delhiwatchcompany.com/cdn/shop/t/21/assets/instant-page.js?v=99963444960178710701798089094" type="module" fetchpriority="low" defer="defer"></script><div id="shopify-section-cf-cart-stock" class="shopify-section"><script type="application/json" data-cf-cart-stock-data>
-{"items":[],"has_oos":false,"count":0,"limit":1,"limit_add":"You can order only one product at a time.","limit_cart":"You can order only one product at a time."}
-</script>
-
-<style>
-  .cf-oos-line-msg, .cf-oos-cart-msg { width: 100%; margin-top: 0.6em; color: #c62a2a; font-size: 0.9em; text-align: left; }
-  .cart-quantity__info{margin-left:auto;}
-  
-   .drawer__panel .cf-oos-cart-msg {     grid-column: 1 / 13;
-    grid-row: 1 / 2; }
-  .cf-oos-row .cart-item__error:not(.cf-oos-line-msg) { display: none !important; }
-  .cf-oos-disabled { opacity: 0.5 !important; cursor: not-allowed !important; }
-</style>
-
-<script>
-  (() => {
-    if (window.cfCartStock) return;
-    window.cfCartStock = true;
-    const cfg = Object.assign({
-      checkout: '[name="checkout"], #checkout, .cart__checkout-button, a[href$="/checkout"]',
-      express: '.additional-checkout-buttons, .cart__dynamic-checkout-buttons, shopify-accelerated-checkout-cart',
-      row: '.cart-item, .cart-drawer-item, .cart__item, .line-item, [data-cart-item], tr, li',
-      qty: 'quantity-input, .quantity, input[name^="updates"]',
-      cartScope: 'form[action$="/cart"], cart-drawer, cart-items, #main-cart-items, [id*="cart-drawer" i], [class*="cart-drawer" i], [id*="CartDrawer"]',
-      ctas: '.cart__ctas',
-      cartOpen: '#cart-icon-bubble, a[href$="/cart"], [aria-controls*="cart" i]',
-      outOfStock: 'This item is out of stock. Remove it to continue.',
-      lowStock: 'Only [stock] left in stock. Reduce the quantity to continue.',
-      cartMsg: 'Some items in your cart are out of stock.',
-    }, window.CFCartStockConfig);
-
-    const SECTION = 'cf-cart-stock';
-    const ROOT = "\/".replace(/\/$/, '');
-    const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
-    const parse = (doc) => {
-      const el = doc.querySelector('[data-cf-cart-stock-data]');
-      return el ? JSON.parse(el.textContent) : null;
-    };
-    let state = null;
-    let refused = false; // a second watch was just turned away
-    const isOver = () => !!state?.limit && state.count > state.limit;
-
-    const findRows = (item) => {
-      const hits = $$(`[data-cart-item-key="${item.key}"], [data-key="${item.key}"], #CartItem-${item.index}, #CartDrawer-Item-${item.index}`);
-      const re = new RegExp(`[?&]variant=${item.variant_id}(\\D|$)`);
-      $$(`a[href*="variant=${item.variant_id}"]`).forEach((a) => {
-        if (re.test(a.getAttribute('href')) && a.closest(cfg.cartScope)) hits.push(a);
-      });
-      const rows = [...new Set(hits.map((el) => el.closest(cfg.row) || el))];
-      return rows.filter((r) => !rows.some((o) => o !== r && o.contains(r)));
-    };
-
-    const placeMsg = (row, msg) => {
-      const qty = row.querySelector(cfg.qty);
-      if (row.tagName === 'TR') (qty?.closest('td') || row.cells[1] || row).appendChild(msg);
-      else if (qty?.parentElement) qty.parentElement.after(msg);
-      else row.appendChild(msg);
-    };
-
-    const ensureMsg = (parent, cls, text, place) => {
-      let msg = parent.querySelector(`.${cls}`);
-      if (!msg) {
-        msg = Object.assign(document.createElement('p'), { className: cls });
-        msg.setAttribute('role', 'alert');
-        place(msg);
-      }
-      if (msg.textContent !== text) msg.textContent = text;
-      return msg;
-    };
-
-    let observer;
-    const apply = () => {
-      observer?.disconnect();
-      const oos = !!state?.has_oos;
-      const stop = oos || isOver();
-      const cartText = oos ? cfg.cartMsg : isOver() ? state.limit_cart : refused ? state.limit_add : '';
-      const keep = new Set();
-
-      // Line warnings
-      if (oos) state.items.filter((i) => i.oos).forEach((item) => {
-        const text = item.stock > 0 ? cfg.lowStock.replace('[stock]', item.stock) : cfg.outOfStock;
-        findRows(item).forEach((row) => {
-          const msg = ensureMsg(row, 'cf-oos-line-msg', text, (m) => placeMsg(row, m));
-          msg.setAttribute('data-cf-oos-line-msg', '');
-          msg.setAttribute('data-cf-oos', 'true');
-          row.classList.add('cf-oos-row');
-          keep.add(msg);
-        });
-      });
-
-      // Checkout buttons: disabled while out of stock, over the order limit, or while the check is pending
-      const lock = stop || pending;
-      $$(cfg.checkout).forEach((btn) => {
-        if (lock && !btn.hasAttribute('data-cf-oos')) {
-          btn.setAttribute('data-cf-oos', btn.disabled ? 'was-disabled' : 'true');
-          btn.classList.add('cf-oos-disabled');
-          btn.setAttribute('aria-disabled', 'true');
-        } else if (!lock && btn.hasAttribute('data-cf-oos')) {
-          const was = btn.getAttribute('data-cf-oos') === 'was-disabled';
-          if (!was) { btn.disabled = false; btn.removeAttribute('aria-disabled'); }
-          btn.classList.remove('cf-oos-disabled');
-          btn.removeAttribute('data-cf-oos');
-        }
-        if (lock && 'disabled' in btn) btn.disabled = true;
-        if (cartText) {
-          const anchor = btn.closest(cfg.ctas) || btn;
-          const next = anchor.nextElementSibling;
-          const msg = next?.classList.contains('cf-oos-cart-msg')
-            ? next
-            : ensureMsg(document.createElement('div'), 'cf-oos-cart-msg', cartText, (m) => anchor.after(m));
-          if (msg.textContent !== cartText) msg.textContent = cartText;
-          keep.add(msg);
-        }
-      });
-
-      // Cleanup + express buttons
-      $$('.cf-oos-line-msg, .cf-oos-cart-msg').forEach((m) => keep.has(m) || m.remove());
-      $$('.cf-oos-row').forEach((r) => r.querySelector('.cf-oos-line-msg') || r.classList.remove('cf-oos-row'));
-      $$(cfg.express).forEach((el) => (el.style.display = stop ? 'none' : ''));
-
-      observer?.observe(document.body, { childList: true, subtree: true });
-    };
-
-    // pending = true from when a check is scheduled until its response arrives.
-    let timer, seq = 0, pending = false;
-    const refresh = (delay = 300) => {
-      clearTimeout(timer);
-      const id = ++seq;
-      pending = true;
-      apply();
-      timer = setTimeout(() => {
-        fetch(`${ROOT}/?sections=${SECTION}`)
-          .then((r) => r.json())
-          .then((json) => {
-            if (id === seq) state = parse(new DOMParser().parseFromString(json[SECTION], 'text/html')) || state;
-          })
-          .catch((e) => console.error('[CF stock]', e))
-          .finally(() => {
-            if (id !== seq) return;
-            pending = false;
-            apply();
-          });
-      }, delay);
-    };
-
-    // Block checkout (window capture runs before theme and Cashfree handlers)
-    const isCheckout = (e) => e.composedPath().some((el) => el.matches?.(cfg.checkout));
-    const block = (e) => { e.preventDefault(); e.stopImmediatePropagation(); };
-    const blocked = () => state?.has_oos || isOver() || pending;
-    window.addEventListener('click', (e) => blocked() && isCheckout(e) && block(e), true);
-    window.addEventListener('submit', (e) => blocked() && e.submitter?.matches(cfg.checkout) && block(e), true);
-
-    const CART_RE = /\/cart\/(add|change|update|clear)/;
-    const origFetch = window.fetch;
-
-    // Order limit: what the whole cart would hold after a cart request
-    const num = (v, other) => { const n = parseInt(v, 10); return Number.isNaN(n) ? other : n; };
-    const readBody = (body) => {
-      try {
-        if (typeof body === 'string') return body.trim()[0] === '{' ? JSON.parse(body) : Object.fromEntries(new URLSearchParams(body));
-        if (body instanceof FormData || body instanceof URLSearchParams) return Object.fromEntries(body);
-      } catch (e) { /* not a body we know */ }
-      return {};
-    };
-    const mayGrow = (action, body) =>
-      action === 'add' || (action === 'change' && num(body.quantity, 0) > 0) || (action === 'update' && !!body.updates);
-    const countAfter = (action, body, cart) => {
-      const find = (ref) => cart.items.find((i) => i.key === String(ref) || String(i.variant_id) === String(ref));
-      if (action === 'add') return [].concat(body.items || body).reduce((n, i) => n + num(i.quantity, 1), cart.item_count);
-      if (action === 'change') {
-        const now = (body.line ? cart.items[body.line - 1] : find(body.id))?.quantity || 0;
-        return cart.item_count - now + num(body.quantity, now);
-      }
-      return Object.entries(body.updates).reduce((n, [ref, qty]) => {
-        const now = (Array.isArray(body.updates) ? cart.items[ref] : find(ref))?.quantity || 0;
-        return n - now + num(qty, now);
-      }, cart.item_count);
-    };
-    // Lowering the quantity always passes, so a cart that is too full can be emptied
-    const fits = (action, body) => origFetch(`${ROOT}/cart.js`, { cache: 'no-store' })
-      .then((r) => r.json())
-      .then((cart) => {
-        const after = countAfter(action, body, cart);
-        return { ok: after <= state.limit || after <= cart.item_count, cart };
-      })
-      .catch(() => ({ ok: true })); // checkout is still guarded
-    // A refused add opens the cart, so the customer sees the watch that is already in it
-    const showCart = () => {
-      const drawer = document.querySelector('cart-drawer');
-      if (!drawer?.renderContents) return;
-      origFetch(`${ROOT}/?sections=cart-drawer,cart-icon-bubble`)
-        .then((r) => r.json())
-        .then((sections) => { drawer.classList.remove('is-empty'); drawer.renderContents({ sections }); })
-        .catch((e) => console.error('[CF cart limit]', e));
-    };
-    const refuse = (action, cart) => {
-      const text = state.limit_add;
-      refused = action === 'add'; // a refused quantity change shows its message on the line itself
-      if (refused) { showCart(); refresh(0); } else apply();
-      // A refused add answers the way Shopify does. A refused quantity answers with the cart as it stands plus the
-      // message: apps that follow the cart (Avada) keep the checkout button off until they get its items.
-      const [status, data] = action === 'add' ? [422, { status: 422 }] : [200, cart];
-      return new Response(JSON.stringify({ ...data, message: text, description: text, errors: text }), {
-        status,
-        headers: { 'Content-Type': 'application/json' },
-      });
-    };
-
-    // Re-check live stock after cart changes, cart open, and back/forward navigation
-    window.fetch = function (input, init) {
-      const action = CART_RE.exec(String(input?.url || input))?.[1];
-      const send = () => {
-        const p = origFetch.apply(this, arguments);
-        if (action) { refused = false; p.then(() => refresh(), () => {}); }
-        return p;
-      };
-      const body = action ? readBody(init?.body) : null;
-      if (!action || !state?.limit || !mayGrow(action, body)) return send();
-      return fits(action, body).then(({ ok, cart }) => (ok ? send() : refuse(action, cart)));
-    };
-    const origOpen = XMLHttpRequest.prototype.open;
-    XMLHttpRequest.prototype.open = function (method, url) {
-      if (CART_RE.test(String(url))) this.addEventListener('loadend', () => refresh());
-      return origOpen.apply(this, arguments);
-    };
-    document.addEventListener('click', (e) => {
-      if (e.target.closest?.(cfg.cartOpen)) { refused = false; refresh(0); }
-    }, true);
-    window.addEventListener('pageshow', (e) => e.persisted && refresh(0));
-
-    const init = () => {
-      state = parse(document);
-      let raf;
-      observer = new MutationObserver(() => raf || (raf = requestAnimationFrame(() => { raf = null; apply(); })));
-      apply();
-      if (state?.items.length) refresh(0);
-    };
-    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
-  })();
-</script>
-
-
-</div><div id="shopify-block-ASytkSGVQMWtUVHhhd__2102808784413787648" class="shopify-block shopify-app-block"><script>
+  </ul><script src="//delhiwatchcompany.com/cdn/shop/t/17/assets/instant-page.js?v=99963444960178710701783947029" type="module" fetchpriority="low" defer="defer"></script><div id="shopify-block-ASytkSGVQMWtUVHhhd__2102808784413787648" class="shopify-block shopify-app-block"><script>
         window.cartbiteMainJsUrl="https://s1.staq-cdn.com/grow/api/js/53224538261/main.js?sId=53224538261&v=QWYQTZQ4CCJVTDLU3H561YDU";
         window.cartBiteCollectionJsUrl="https://cdn.shopify.com/extensions/01a29856-6ea4-7482-80dd-cfb30d03d058/cartbite-94-12700b771a4e5493c0e15b210953dd488d31fe5b8b9042e04df60d8aca4f4e2d/assets/cartbite-collection.js"
         setTimeout(async ()=>{
